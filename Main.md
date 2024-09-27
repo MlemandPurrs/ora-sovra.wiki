@@ -1,73 +1,73 @@
 Welcome ! this page intends to give a plain text description of what is different in the Sovra mod compared to the original.
 the changes from RA mod in OpenRA release-20231010 to SovRA mod release-27092024 are:
 
-General Changes
-added a third Soviet faction: Belarus
-Belarus has got the M.A.D. Tank as its special unit, and an Air Drop power.
+General Changes  
+added a third Soviet faction: Belarus  
+Belarus has got the M.A.D. Tank as its special unit, and an Air Drop power.  
 
-Tooltips tried to get some sanity applied to them, will list build limit at begin instead of
-somewhere in the middle. The Strong/Weak vs. bit, and the Special ability: text got an 
-empty line added before it, so that it can better stand out.
+Tooltips tried to get some sanity applied to them, will list build limit at begin instead of  
+somewhere in the middle. The Strong/Weak vs. bit, and the Special ability: text got an  
+empty line added before it, so that it can better stand out.  
 
-Colorpicker adjusted to be more lax, and given MP housecolors from original TD and RA.
+Colorpicker adjusted to be more lax, and given MP housecolors from original TD and RA.  
 
-Reduced unit veterancy ranks to 3 from 4. Self-healing gets obtained at Rank 3 instead.
-With veterancy ranks Aircraft reload their ammo faster instead of increasing rate of fire.
+Reduced unit veterancy ranks to 3 from 4. Self-healing gets obtained at Rank 3 instead.  
+With veterancy ranks Aircraft reload their ammo faster instead of increasing rate of fire.  
 
-Changed default starting money to 10k
-BuildTimeSpeedReduction set to 100, 90, 80, 70, 60, 50 for every production type.
+Changed default starting money to 10k  
+BuildTimeSpeedReduction set to 100, 90, 80, 70, 60, 50 for every production type.  
 
-added ERCC Refinery as a tickbox option, that is by default ticked on.
-a version of the thing implemented with changes:
--did not turn around the Harvester while unloading for no reason.
--does not have weird transparency mechanics attached.
--wtf is that hitshape ?! reverted to use regular Refinery hitshape instead.
--fixed the footprint to actually correspond to the graphic, one impassable was placed into the bottom row instead of the second row begin and so on.
+added ERCC Refinery as a tickbox option, that is by default ticked on.  
+a version of the thing implemented with changes:  
+-did not turn around the Harvester while unloading for no reason.  
+-does not have weird transparency mechanics attached.  
+-wtf is that hitshape ?! reverted to use regular Refinery hitshape instead.  
+-fixed the footprint to actually correspond to the graphic, one impassable was placed into the bottom row instead of the second row begin and so on.  
 
-add the Country bonuses from original RA as Country Tech, with the important change to affect only Units instead of the whole arsenal.
-The Country Tech first requires a Tech Center to be built in order to get activated.
-Those are the available ingame bonuses for each MP selectable country:
--England: +10% increased durability.
--France: +10% faster rate of fire.
--Germany: +10% increased firepower.
--Russia: +10% cheaper production costs.
--Ukraine: +10% faster movement speed.
--Belarus: +10% faster production speed.
+add the Country bonuses from original RA as Country Tech, with the important change to affect only Units instead of the whole arsenal.  
+The Country Tech first requires a Tech Center to be built in order to get activated.  
+Those are the available ingame bonuses for each MP selectable country:  
+-England: +10% increased durability.  
+-France: +10% faster rate of fire.  
+-Germany: +10% increased firepower.  
+-Russia: +10% cheaper production costs.  
+-Ukraine: +10% faster movement speed.  
+-Belarus: +10% faster production speed.  
 
-updated the GPS dot, Ships and Subs are distinguishable,
-Badgers use their own icon, Mammoths, Giant Ants got their own.
-the old naval icon is used to denote naval production structures.
+updated the GPS dot, Ships and Subs are distinguishable,  
+Badgers use their own icon, Mammoths, Giant Ants got their own.  
+the old naval icon is used to denote naval production structures.  
   
-Transport type units got their own armor type Medium, which is durability-wise somewhere 
-between Light and Heavy.
-Units with Medium armor will suffer less damage than Light, but more than Heavy.
+Transport type units got their own armor type Medium, which is durability-wise somewhere  
+between Light and Heavy.  
+Units with Medium armor will suffer less damage than Light, but more than Heavy.  
 
-The Crate got enabled its missing nuclear explosion.
+The Crate got enabled its missing nuclear explosion.  
 
-Building changes
+Building changes  
 
-General
-Tech Tree is initially more open, can make Power Plant, Barracks or Refinery right away.
-QOL change: all structure animations pause while during placement.
-QOL change: normalized the speed of structure animations like flags waving, fans rotating.
-The cloaked units detection of defenses get universally paused on lowpower.
-Tech Structures leave behind a husk that can be restored.
+General  
+Tech Tree is initially more open, can make Power Plant, Barracks or Refinery right away.  
+QOL change: all structure animations pause while during placement.  
+QOL change: normalized the speed of structure animations like flags waving, fans rotating.  
+The cloaked units detection of defenses get universally paused on lowpower.  
+Tech Structures leave behind a husk that can be restored.  
 
-Missiles of land units will get blocked by Concrete Walls.
-Those are:
-Anti-Ground Missiles of Destroyer, and the Phase Vehicle,
-Rocket pods of Mammoth,
-the AT rocket of Rocket Soldier,
-Chrono Tank rockets.
+Missiles of land units will get blocked by Concrete Walls.  
+Those are:  
+Anti-Ground Missiles of Destroyer, and the Phase Vehicle,  
+Rocket pods of Mammoth,  
+the AT rocket of Rocket Soldier,  
+Chrono Tank rockets.  
 
-Slow down the buildup animation across all structures.
-Structures will not change power consumption while during build-up.
-Stealth detection not available during build-up.
-Production waits for build-up to finish before commencing.
+Slow down the buildup animation across all structures.  
+Structures will not change power consumption while during build-up.  
+Stealth detection not available during build-up.  
+Production waits for build-up to finish before commencing.  
 
-added a husk frame for all base buildings to be used for WithDeathAnimation
-exceptions: Anti-Air Gun, Silo and Kennel, GAP Generator, Iron Curtain, Chronosphere, Missile Silo
-(havent found any for those, sorry)
+added a husk frame for all base buildings to be used for WithDeathAnimation  
+exceptions: Anti-Air Gun, Silo and Kennel, GAP Generator, Iron Curtain, Chronosphere, Missile Silo  
+(havent found any for those, sorry)  
 
 Construction Yard 
 Now generates 50 Power, allowing more initial freedom.
