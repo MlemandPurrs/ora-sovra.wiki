@@ -1,1 +1,1 @@
-![hierarchysoviet](https://github.com/user-attachments/assets/f3f457f8-b0d6-4ced-8632-e0591bd9a49c)
+![hierarchysoviet](https://github.com/user-attachments/assets/829d2ff7-e91d-4d53-a264-584866ac2f25)
