@@ -511,49 +511,49 @@ Production cost reduced to 1150$ from 1350$
 This means one Yak costs the same as one Heavy Tank.
 Yak plane weaponry changed to do a strafing run.
 
-MiG Attack Plane
-Price reduced to 1800$ from 2000$
-Maverick can shoot at detected submarines, just like Depthcharges.
+MiG Attack Plane  
+Price reduced to 1800$ from 2000$  
+Maverick can shoot at detected submarines, just like Depthcharges.  
 
-Support Power changes
-General
-All support powers pause while on lowpower.
-This change makes it possible to disrupt anything by cutting power with a Spy.
+Support Power changes  
+General  
+All support powers pause while on lowpower.  
+This change makes it possible to disrupt anything by cutting power with a Spy.  
 
-Paratroopers
-changed the order of units during the dropping sequence to ensure Rocket Soldiers land sooner.
-Paradrop range reduced to 2c256
+Paratroopers  
+changed the order of units during the dropping sequence to ensure Rocket Soldiers land sooner.  
+Paradrop range reduced to 2c256  
 
-Spy Plane
-visual: given a new icon.
-Requires a Radar Dome in order to become available.
-Detects cloaked units.(but not Submarines!)
+Spy Plane  
+visual: given a new icon.  
+Requires a Radar Dome in order to become available.  
+Detects cloaked units.(but not Submarines!)  
 
-Parabombs
-Requires a Tech Center in order to become available.
+Parabombs  
+Requires a Tech Center in order to become available.  
 
-Air Drop (NEW)
-The special power of Belarus allows a Badger to air drop a pair of Heavy Tanks anywhere
-on the map. Its becoming available with a Radar Dome getting built.
-The Heavy Tanks had to get some parts of their armor stripped away to become air droppable,
-and so arrive at half-health when parachuted.
+Air Drop (NEW)  
+The special power of Belarus allows a Badger to air drop a pair of Heavy Tanks anywhere  
+on the map. Its becoming available with a Radar Dome getting built.  
+The Heavy Tanks had to get some parts of their armor stripped away to become air droppable,  
+and so arrive at half-health when parachuted.  
 
-Sonar Pulse
-Becomes available with a Radar Dome for both sides, not needing infiltration with a Spy to activate.
-Recharge time increased to 45sec from 30sec.
-changed the way how it works:
-The affected Subs get pinged, and cannot submerge for 20 seconds.
+Sonar Pulse  
+Becomes available with a Radar Dome for both sides, not needing infiltration with a Spy to activate.  
+Recharge time increased to 45sec from 30sec.  
+changed the way how it works:  
+The affected Subs get pinged, and cannot submerge for 20 seconds.  
 
-Invulnerability
-Affects 9x9 square instead of a plus shape.
-recharge added 30 seconds.
+Invulnerability  
+Affects 9x9 square instead of a plus shape.  
+recharge added 30 seconds.  
 
-Advanced Chronoshift
-needs +1 minute to charge-up. 4500 frames up from 3000 frames.
+Advanced Chronoshift  
+needs +1 minute to charge-up. 4500 frames up from 3000 frames.  
 
-Atom Bomb
-reduce Atom Bomb recharge time to 7,5min from 9min
+Atom Bomb  
+reduce Atom Bomb recharge time to 7,5min from 9min  
 
-AI changes
-The AI can use Sonar Pulse and Iron Curtain.
-add an new custom AI that is loosely modeled after the Hard AI in the old Unplugged mod.
+AI changes  
+The AI can use Sonar Pulse and Iron Curtain.  
+add an new custom AI that is loosely modeled after the Hard AI in the old Unplugged mod.  
